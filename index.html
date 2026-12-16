@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Uday Sharma — Aerospace engineering, independent research, and technical problem-solving.">
+<title>Uday Sharma | Aerospace Engineering</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg:#080d16; --panel:#0e1724; --panel2:#111e2d;
+  --line:#223247; --text:#e8f0f8; --muted:#91a3b8;
+  --cyan:#57d5df; --blue:#6da9ff; --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(var(--max),calc(100% - 48px));margin:auto}
+.mono{font-family:"DM Mono",monospace}
+.eyebrow{font:12px "DM Mono",monospace;letter-spacing:2px;text-transform:uppercase;color:var(--cyan)}
+header{height:76px;position:fixed;z-index:20;inset:0 0 auto;background:#080d16eF;border-bottom:1px solid #223247aa;backdrop-filter:blur(16px)}
+.nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;letter-spacing:-1px;font-size:19px}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:30px;align-items:center}
+nav a{font-size:12px;color:var(--muted);transition:.2s}
+nav a:hover,nav a.active{color:var(--cyan)}
+.nav-contact{border:1px solid var(--line);padding:9px 15px;border-radius:4px}
+.menu{display:none;background:none;border:0;color:var(--text);font-size:24px}
+.hero{min-height:760px;padding:170px 0 100px;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero:before{content:"";position:absolute;width:700px;height:700px;border:1px solid #1c4052;border-radius:50%;right:-110px;top:30px;box-shadow:0 0 0 70px #0d25301c,0 0 0 140px #0d253015}
+.hero:after{content:"";position:absolute;width:460px;height:460px;border:1px solid #24546a;border-radius:50%;right:10px;top:150px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:1}
+h1{font-size:clamp(48px,7vw,83px);line-height:1.04;letter-spacing:-5px;margin:22px 0}
+h1 span{color:var(--cyan)}
+.hero-copy{font-size:17px;color:var(--muted);max-width:570px}
+.actions{display:flex;gap:13px;margin-top:35px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:4px;font-size:13px;font-weight:700;transition:.2s}
+.btn-primary{background:var(--cyan);color:#061117}
+.btn-primary:hover{background:#8cebf0;transform:translateY(-2px)}
+.btn-outline{border:1px solid var(--line);color:var(--text)}
+.btn-outline:hover{border-color:var(--cyan)}
+.hero-visual{height:400px;position:relative;display:grid;place-items:center}
+.orbit{width:310px;height:310px;border:1px solid #326078;border-radius:50%;position:absolute;transform:rotate(-25deg) scaleY(.55)}
+.orbit.two{width:390px;height:390px;transform:rotate(55deg) scaleY(.48);border-color:#23435c}
+.orbit.three{width:230px;height:230px;transform:rotate(20deg) scaleY(.7);border-color:#28566a}
+.planet{width:115px;height:115px;border-radius:50%;background:radial-gradient(circle at 30% 28%,#a4f3ed,#26718b 40%,#102b46 75%);box-shadow:0 0 75px #3bbdca44;z-index:2}
+.orbit-dot{position:absolute;width:9px;height:9px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan);top:20%;left:17%}
+.visual-label{position:absolute;font:10px "DM Mono",monospace;color:#7793a9;letter-spacing:1px}
+.label-a{top:20px;right:0}.label-b{bottom:25px;left:0}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:25px 0}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.stat strong{display:block;font-size:26px;letter-spacing:-1px}
+.stat span{font:11px "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:1px}
+section{padding:105px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:42px}
+h2{font-size:clamp(32px,4vw,47px);line-height:1.15;letter-spacing:-2px;margin:10px 0}
+.section-intro{max-width:430px;color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:7px;overflow:hidden;transition:.25s}
+.card:hover{border-color:#397b8d;transform:translateY(-3px)}
+.card-art{height:205px;background:linear-gradient(135deg,#112638,#0b1725);position:relative;overflow:hidden;display:grid;place-items:center}
+.card-art:before{content:"";position:absolute;width:230px;height:230px;border:1px solid #3a7182;border-radius:50%;transform:scaleY(.38) rotate(-25deg)}
+.card-art:after{content:"";position:absolute;width:160px;height:160px;border:1px solid #2b536c;border-radius:50%;transform:scaleY(.55) rotate(30deg)}
+.art-code{z-index:1;font:12px "DM Mono",monospace;color:var(--cyan);letter-spacing:2px}
+.card-body{padding:25px}
+.card-meta{display:flex;justify-content:space-between;gap:15px;font:10px "DM Mono",monospace;color:var(--cyan);text-transform:uppercase;letter-spacing:1px}
+.card h3{font-size:21px;margin:14px 0 9px;letter-spacing:-.6px}
+.card p{font-size:13px;color:var(--muted);margin:0 0 22px}
+.tags{display:flex;gap:7px;flex-wrap:wrap}
+.tag{font:10px "DM Mono",monospace;color:#a6b8c9;border:1px solid #293e52;padding:5px 8px;border-radius:3px}
+.card-link{display:inline-block;margin-top:22px;font-size:12px;color:var(--cyan)}
+.card-link:hover{text-decoration:underline}
+.research{background:#0b121d;border-top:1px solid #1d2b3b;border-bottom:1px solid #1d2b3b}
+.research-list{display:grid;gap:12px}
+.paper{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:5px;display:grid;grid-template-columns:55px 1fr auto;gap:22px;align-items:center}
+.paper-number{font:22px "DM Mono",monospace;color:#52758b}
+.paper h3{font-size:18px;margin:0 0 6px}
+.paper p{font-size:12px;color:var(--muted);margin:0}
+.paper-link{font-size:12px;color:var(--cyan);white-space:nowrap}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+.about-copy{color:var(--muted);font-size:14px}
+.about-copy p{margin:0 0 18px}
+.focus-list{border-top:1px solid var(--line)}
+.focus{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-bottom:1px solid var(--line);font-size:13px}
+.focus span:last-child{font:10px "DM Mono",monospace;color:var(--cyan)}
+.contact{background:linear-gradient(110deg,#102334,#0c1725);border:1px solid #294457;padding:55px;border-radius:7px;display:flex;align-items:center;justify-content:space-between;gap:30px}
+.contact h2{max-width:520px}
+.contact p{color:var(--muted);font-size:14px}
+footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-size:11px}
+.footer-row{display:flex;justify-content:space-between;gap:20px}
+.detail{display:none;padding:130px 0 90px;min-height:80vh}
+.detail.open{display:block}
+.detail-back{display:inline-block;color:var(--cyan);font:11px "DM Mono",monospace;margin-bottom:35px}
+.detail h1{font-size:clamp(38px,5vw,62px);letter-spacing:-3px;max-width:900px}
+.detail-lead{font-size:18px;color:var(--muted);max-width:750px}
+.detail-layout{display:grid;grid-template-columns:2fr 1fr;gap:65px;margin-top:55px}
+.detail-main h2{font-size:25px;letter-spacing:-1px;margin-top:35px}
+.detail-main p,.detail-main li{font-size:14px;color:var(--muted)}
+.detail-main ul{padding-left:20px}
+.detail-side{border-top:1px solid var(--line);align-self:start}
+.side-item{padding:17px 0;border-bottom:1px solid var(--line)}
+.side-item small{display:block;color:var(--cyan);font:10px "DM Mono",monospace;text-transform:uppercase}
+.side-item span{font-size:13px}
+.status{display:inline-block;border:1px solid #5e8c67;color:#9dd8a5;padding:5px 9px;font:10px "DM Mono",monospace;border-radius:3px}
+@media(max-width:760px){
+ .container{width:calc(100% - 34px)}
+ nav{display:none;position:absolute;top:76px;left:0;right:0;background:var(--panel);padding:25px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+ nav.open{display:flex}.menu{display:block}
+ .hero{padding-top:130px;min-height:auto}
+ .hero-grid{grid-template-columns:1fr;gap:20px}
+ .hero-visual{height:270px}.orbit{width:230px;height:230px}.orbit.two{width:290px;height:290px}
+ h1{letter-spacing:-3px}
+ .stat-grid{grid-template-columns:1fr 1fr}
+ .cards{grid-template-columns:1fr}
+ section{padding:75px 0}
+ .section-head{display:block}
+ .about-grid,.detail-layout{grid-template-columns:1fr;gap:30px}
+ .paper{grid-template-columns:35px 1fr}.paper-link{grid-column:2}
+ .contact{padding:30px;display:block}
+ .footer-row{display:block}.footer-row span{display:block;margin:8px 0}
+}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="logo" href="#home">US<span>.</span></a>
+  <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+  <nav>
+   <a href="#home">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact ↗</a>
+  </nav>
+ </div>
+</header>
+
+<main id="main">
+<div id="home-page">
+ <section class="hero" id="home">
+  <div class="container hero-grid">
+   <div>
+    <div class="eyebrow">Uday Sharma / Aerospace Engineering</div>
+    <h1>Engineering<br>across <span>disciplines.</span></h1>
+    <p class="hero-copy">Aerospace engineering student at UC Davis exploring the intersection of aerodynamic design, computational analysis, independent research, and technical problem-solving.</p>
+    <div class="actions">
+     <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
+     <a class="btn btn-outline" href="#about">About me</a>
+    </div>
+   </div>
+   <div class="hero-visual" aria-label="Abstract orbital engineering illustration">
+    <div class="orbit"><i class="orbit-dot"></i></div><div class="orbit two"></div><div class="orbit three"></div><div class="planet"></div>
+    <span class="visual-label label-a">AEROSPACE / SYSTEMS</span><span class="visual-label label-b">DESIGN · ANALYSIS · RESEARCH</span>
+   </div>
+  </div>
+ </section>
+
+ <div class="stats"><div class="container stat-grid">
+  <div class="stat"><strong>13,000+</strong><span>Ukraine video geolocations</span></div>
+  <div class="stat"><strong>2</strong><span>Independent research papers</span></div>
+  <div class="stat"><strong>UC Davis</strong><span>Aerospace engineering</span></div>
+ </div></div>
+
+ <section id="projects">
+  <div class="container">
+   <div class="section-head"><div><div class="eyebrow">01 / Selected work</div><h2>Projects</h2></div><p class="section-intro">Practical engineering and analytical work spanning aerodynamic design, unmanned aircraft, and geospatial intelligence.</p></div>
+   <div class="cards">
+    <article class="card">
+     <div class="card-art"><span class="art-code">FSAE / AERO / 001</span></div>
+     <div class="card-body"><div class="card-meta"><span>Formula Student</span><span>01</span></div><h3>Front Wing & Aerodynamics</h3><p>Contributing to the aerodynamic development of a Formula Student vehicle, with a focus on front-wing design and aerodynamic performance.</p><div class="tags"><span class="tag">CAD</span><span class="tag">Aerodynamics</span><span class="tag">CFD</span></div><a class="card-link" href="#project-fsae" onclick="showDetail('fsae')">View case study ↗</a></div>
+    </article>
+    <article class="card">
+     <div class="card-art"><span class="art-code">UAV / DESIGN / 002</span></div>
+     <div class="card-body"><div class="card-meta"><span>Independent design</span><span>02</span></div><h3>Fixed-Wing UAV Development</h3><p>An independent aircraft design project exploring configuration, aerodynamic sizing, structural considerations, and integrated systems.</p><div class="tags"><span class="tag">Aircraft design</span><span class="tag">Aerodynamics</span><span class="tag">CAD</span></div><a class="card-link" href="#project-uav" onclick="showDetail('uav')">View project ↗</a></div>
+    </article>
+    <article class="card">
+     <div class="card-art"><span class="art-code">GEOINT / OSINT / 003</span></div>
+     <div class="card-body"><div class="card-meta"><span>Geospatial intelligence</span><span>03</span></div><h3>Ukraine OSINT & Geolocation</h3><p>Open-source video geolocation and verification work documenting events in the war in Ukraine, contributing to a collaborative mapping effort.</p><div class="tags"><span class="tag">Geolocation</span><span class="tag">GIS</span><span class="tag">Verification</span></div><a class="card-link" href="#project-osint" onclick="showDetail('osint')">View case study ↗</a></div>
+    </article>
+   </div>
+  </div>
+ </section>
+
+ <section class="research" id="research">
+  <div class="container">
+   <div class="section-head"><div><div class="eyebrow">02 / Independent scholarship</div><h2>Research</h2></div><p class="section-intro">Independent research into the orbital environment, space sustainability, and the strategic implications of activity in low Earth orbit.</p></div>
+   <div class="research-list">
+    <article class="paper"><div class="paper-number">01</div><div><h3>Orbital Debris Remediation in Low Earth Orbit</h3><p>Independent research · Sole author · Low Earth orbit sustainability and debris mitigation.</p></div><a class="paper-link" href="#paper-debris" onclick="showDetail('debris')">Read more ↗</a></article>
+    <article class="paper"><div class="paper-number">02</div><div><h3>Military Satellite Interactions in Low Earth Orbit</h3><p>Independent research · Sole author · Military space activity and interactions in LEO.</p></div><a class="paper-link" href="#paper-military" onclick="showDetail('military')">Read more ↗</a></article>
+   </div>
+  </div>
+ </section>
+
+ <section id="about">
+  <div class="container">
+   <div class="section-head"><div><div class="eyebrow">03 / Background</div><h2>About</h2></div></div>
+   <div class="about-grid">
+    <div class="about-copy">
+     <p>I'm Uday Sharma, an Aerospace Science and Engineering student at the University of California, Davis. I'm interested in how engineering, analysis, and emerging technologies can address complex problems — from aerodynamic performance to the long-term sustainability of space.</p>
+     <p>My work spans hands-on engineering through Formula Student, independent research into the orbital environment, and large-scale open-source geospatial analysis. I enjoy learning new technical disciplines and applying them to problems where rigorous analysis matters.</p>
+     <p>I'm particularly interested in aerospace systems, aircraft design, space technology, and the engineering challenges behind making advanced capabilities more accessible.</p>
+    </div>
+    <div class="focus-list">
+     <div class="focus"><span>Aerospace engineering</span><span>01</span></div>
+     <div class="focus"><span>Aerodynamics & CAD</span><span>02</span></div>
+     <div class="focus"><span>Computational analysis</span><span>03</span></div>
+     <div class="focus"><span>Geospatial intelligence</span><span>04</span></div>
+     <div class="focus"><span>Independent research</span><span>05</span></div>
+    </div>
+   </div>
+  </div>
+ </section>
+
+ <section id="contact">
+  <div class="container">
+   <div class="contact"><div><div class="eyebrow">04 / Get in touch</div><h2>Let's talk engineering.</h2><p>Interested in aerospace opportunities, technical collaboration, or research? I'd be glad to connect.</p></div><div class="actions"><a class="btn btn-primary" href="mailto:YOUR_EMAIL_HERE">Email me ↗</a><a class="btn btn-outline" href="YOUR_LINKEDIN_URL">LinkedIn ↗</a></div></div>
+  </div>
+ </section>
+</div>
+
+<!-- PROJECT CASE STUDIES -->
+<section class="detail" id="detail-fsae"><div class="container">
+ <a class="detail-back" href="#projects" onclick="hideDetails()">← BACK TO PROJECTS</a>
+ <div class="eyebrow">PROJECT 01 / FORMULA STUDENT</div><h1>Front Wing & Aerodynamics</h1>
+ <p class="detail-lead">Aerodynamic development for a Formula Student vehicle, focused on understanding and improving the performance of the front-wing assembly.</p>
+ <div class="detail-layout"><div class="detail-main">
+  <h2>Overview</h2><p>As a member of the Formula Student aerodynamics subteam, I contribute to the design and development of the vehicle's aerodynamic package, with a particular focus on the front wing.</p>
+  <h2>Engineering approach</h2><p>The project involves translating aerodynamic objectives into a practical geometry, evaluating design choices, and iterating toward a configuration that performs within the constraints of a student-built race car.</p>
+  <h2>Work to document</h2><ul><li>Front-wing geometry and CAD development.</li><li>Airfoil and multi-element configuration decisions.</li><li>CFD setup, boundary conditions, and force interpretation.</li><li>Design iterations and comparison of aerodynamic results.</li><li>Manufacturing and packaging considerations.</li></ul>
+  <h2>Results & lessons</h2><p>This section will be updated with validated simulation results, design iterations, and supporting CAD or flow visualizations as the work develops.</p>
+  <p><strong>Suggested media:</strong> CAD render, annotated wing geometry, CFD pressure plot, and a comparison of design iterations.</p>
+ </div><aside class="detail-side"><div class="side-item"><small>Organization</small><span>UC Davis Formula Student</span></div><div class="side-item"><small>Team</small><span>Aerodynamics</span></div><div class="side-item"><small>Focus</small><span>Front-wing design</span></div><div class="side-item"><small>Tools</small><span>CAD / CFD / analysis</span></div><div class="side-item"><small>Role</small><span>Team contributor</span></div></aside></div>
+ </div></section>
+
+<section class="detail" id="detail-uav"><div class="container">
+ <a class="detail-back" href="#projects" onclick="hideDetails()">← BACK TO PROJECTS</a>
+ <div class="eyebrow">PROJECT 02 / INDEPENDENT AIRCRAFT DESIGN</div><h1>Fixed-Wing UAV Development</h1><span class="status">IN DEVELOPMENT</span>
+ <p class="detail-lead">An independent aircraft design project exploring the process of taking an unmanned aircraft from initial requirements through configuration, analysis, and detailed design.</p>
+ <div class="detail-layout"><div class="detail-main">
+  <h2>Project objective</h2><p>Develop a fixed-wing UAV through a structured aircraft-design process. The project is intended to connect aerodynamic theory, performance estimation, configuration selection, CAD, and engineering trade-offs.</p>
+  <h2>Planned engineering work</h2><ul><li>Define mission requirements and design constraints.</li><li>Evaluate aircraft configurations and select a baseline layout.</li><li>Estimate wing loading, aspect ratio, and performance.</li><li>Develop aerodynamic geometry and a three-dimensional CAD model.</li><li>Consider propulsion, structures, stability, and control.</li><li>Iterate the design using analysis and documented trade studies.</li></ul>
+  <h2>Current status</h2><p>This project is in development. Completed work, design decisions, and validated results will be added as the aircraft takes shape.</p>
+  <p><strong>Suggested media:</strong> initial configuration sketch, CAD model, airfoil geometry, and performance analysis plots.</p>
+ </div><aside class="detail-side"><div class="side-item"><small>Project type</small><span>Independent design</span></div><div class="side-item"><small>Platform</small><span>Fixed-wing UAV</span></div><div class="side-item"><small>Status</small><span>In development</span></div><div class="side-item"><small>Focus</small><span>Aircraft design & analysis</span></div></aside></div>
+ </div></section>
+
+<section class="detail" id="detail-osint"><div class="container">
+ <a class="detail-back" href="#projects" onclick="hideDetails()">← BACK TO PROJECTS</a>
+ <div class="eyebrow">PROJECT 03 / GEOINT & OPEN-SOURCE ANALYSIS</div><h1>Ukraine OSINT & Geolocation</h1>
+ <p class="detail-lead">Large-scale open-source geolocation and verification work supporting the documentation and mapping of events during Russia's full-scale invasion of Ukraine.</p>
+ <div class="detail-layout"><div class="detail-main">
+  <h2>Overview</h2><p>Contributed to a collaborative open-source intelligence effort associated with the Andrew Perpetua team and the RoadtoMars identity. The work involves examining publicly available visual material, establishing geographic context, and assessing whether claims about events can be independently verified.</p>
+  <h2>Methodology</h2><ul><li>Review publicly available video and imagery.</li><li>Identify geographic features, terrain, buildings, roads, and other visual references.</li><li>Compare visual evidence with geographic and satellite imagery sources.</li><li>Assess consistency between the claimed location and the available evidence.</li><li>Document verified findings for use in collaborative mapping.</li></ul>
+  <h2>Scale & contribution</h2><p>More than 13,000 video geolocations contributed to the broader mapping effort. This work combines visual analysis, geographic reasoning, evidence assessment, and consistent documentation.</p>
+  <h2>Technical challenges</h2><p>Geolocating footage can require reasoning from limited visual information, changing landscapes, incomplete context, and inconsistent source claims. The process requires careful distinction between confirmed locations and uncertain assessments.</p>
+  <h2>Attribution & examples</h2><p>Public attribution: RoadtoMars. Selected examples, map excerpts, and methodology demonstrations can be added here, with sensitive information and any details that could compromise people or operations excluded.</p>
+ </div><aside class="detail-side"><div class="side-item"><small>Affiliation</small><span>Andrew Perpetua OSINT team</span></div><div class="side-item"><small>Public identity</small><span>RoadtoMars</span></div><div class="side-item"><small>Contribution</small><span>13,000+ video geolocations</span></div><div class="side-item"><small>Methods</small><span>Visual verification / geolocation</span></div><div class="side-item"><small>Domain</small><span>Open-source intelligence</span></div></aside></div>
+ </div></section>
+
+<!-- RESEARCH DETAILS -->
+<section class="detail" id="detail-debris"><div class="container">
+ <a class="detail-back" href="#research" onclick="hideDetails()">← BACK TO RESEARCH</a>
+ <div class="eyebrow">RESEARCH 01 / SPACE SUSTAINABILITY</div><h1>Orbital Debris Remediation in Low Earth Orbit</h1>
+ <p class="detail-lead">Independent research examining the challenge of orbital debris and approaches to remediation in low Earth orbit.</p>
+ <div class="detail-layout"><div class="detail-main">
+  <h2>Research overview</h2><p>This paper examines the orbital debris problem in low Earth orbit, including the risks posed by accumulated debris and the technical and operational challenges associated with remediation.</p>
+  <h2>Research questions</h2><ul><li>What makes the orbital debris environment difficult to manage?</li><li>What remediation approaches are technically plausible?</li><li>What engineering, economic, and operational constraints affect implementation?</li></ul>
+  <h2>Abstract</h2><p>Replace this placeholder with the abstract from the completed paper.</p>
+  <h2>Findings</h2><p>Add the paper's actual conclusions and principal findings here. This section should reflect the submitted research rather than imply results that have not been established.</p>
+  <h2>Full paper</h2><p><a class="card-link" href="papers/orbital-debris-remediation.pdf">Download research paper ↗</a></p>
+ </div><aside class="detail-side"><div class="side-item"><small>Author</small><span>Uday Sharma</span></div><div class="side-item"><small>Type</small><span>Independent research</span></div><div class="side-item"><small>Topic</small><span>Orbital debris remediation</span></div><div class="side-item"><small>Publication</small><span>Independent paper</span></div></aside></div>
+ </div></section>
+
+<section class="detail" id="detail-military"><div class="container">
+ <a class="detail-back" href="#research" onclick="hideDetails()">← BACK TO RESEARCH</a>
+ <div class="eyebrow">RESEARCH 02 / SPACE SYSTEMS</div><h1>Military Satellite Interactions in Low Earth Orbit</h1>
+ <p class="detail-lead">Independent research exploring military satellite activity and interactions in the increasingly contested low Earth orbit environment.</p>
+ <div class="detail-layout"><div class="detail-main">
+  <h2>Research overview</h2><p>This paper examines military satellite activity in low Earth orbit and the implications of satellite interactions for space security and the operation of orbital systems.</p>
+  <h2>Research questions</h2><ul><li>How do military space systems interact in low Earth orbit?</li><li>What strategic and operational considerations shape those interactions?</li><li>What technical and policy challenges arise as orbital activity increases?</li></ul>
+  <h2>Abstract</h2><p>Replace this placeholder with the abstract from the completed paper.</p>
+  <h2>Findings</h2><p>Add the paper's actual conclusions and principal findings here. Keep the summary faithful to the research and its sources.</p>
+  <h2>Full paper</h2><p><a class="card-link" href="papers/military-satellite-interactions.pdf">Download research paper ↗</a></p>
+ </div><aside class="detail-side"><div class="side-item"><small>Author</small><span>Uday Sharma</span></div><div class="side-item"><small>Type</small><span>Independent research</span></div><div class="side-item"><small>Topic</small><span>Military satellite interactions</span></div><div class="side-item"><small>Publication</small><span>Independent paper</span></div></aside></div>
+ </div></section>
+</main>
+
+<footer><div class="container footer-row"><span>© 2026 Uday Sharma</span><span>Aerospace engineering · Research · Technical problem-solving</span><span class="mono">BUILT WITH INTENT.</span></div></footer>
+
+<script>
+function showDetail(name){
+ document.getElementById('home-page').style.display='none';
+ document.querySelectorAll('.detail').forEach(el=>el.classList.remove('open'));
+ const target=document.getElementById('detail-'+name);
+ if(target) target.classList.add('open');
+ window.scrollTo({top:0,behavior:'instant'});
+}
+function hideDetails(){
+ document.querySelectorAll('.detail').forEach(el=>el.classList.remove('open'));
+ document.getElementById('home-page').style.display='block';
+}
+document.querySelectorAll('nav a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  hideDetails();
+  document.querySelector('nav').classList.remove('open');
+ });
+});
+window.addEventListener('hashchange',()=>{
+ if(!location.hash.startsWith('#project-')&&!location.hash.startsWith('#paper-')) hideDetails();
+});
+</script>
+</body>
+</html>
