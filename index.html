@@ -76,6 +76,22 @@ h2{font-size:clamp(32px,4vw,47px);line-height:1.15;letter-spacing:-2px;margin:10
 .tag{font:10px "DM Mono",monospace;color:#a6b8c9;border:1px solid #293e52;padding:5px 8px;border-radius:3px}
 .card-link{display:inline-block;margin-top:22px;font-size:12px;color:var(--cyan)}
 .card-link:hover{text-decoration:underline}
+.experience-list{display:grid;gap:15px}
+.experience-card,.leadership-card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:27px}
+.experience-top{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}
+.experience-card h3,.leadership-card h3{font-size:21px;margin:8px 0 2px;letter-spacing:-.5px}
+.experience-role{color:var(--muted);font-size:12px;margin:0}
+.experience-index{font:22px "DM Mono",monospace;color:#52758b}
+.experience-card>p,.leadership-card p{color:var(--muted);font-size:13px}
+.experience-card ul{padding-left:19px;color:var(--muted);font-size:12px}
+.experience-card li{margin:7px 0}
+.leadership-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.leadership-card p{margin-bottom:0}
+.skills-panel{margin-top:55px;padding-top:30px;border-top:1px solid var(--line)}
+.skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.skills-grid div{display:grid;gap:5px}
+.skills-grid strong{font-size:13px}
+.skills-grid span{font-size:12px;color:var(--muted)}
 .research{background:#0b121d;border-top:1px solid #1d2b3b;border-bottom:1px solid #1d2b3b}
 .research-list{display:grid;gap:12px}
 .paper{padding:25px;background:var(--panel);border:1px solid var(--line);border-radius:5px;display:grid;grid-template-columns:55px 1fr auto;gap:22px;align-items:center}
@@ -118,6 +134,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
  h1{letter-spacing:-3px}
  .stat-grid{grid-template-columns:1fr 1fr}
  .cards{grid-template-columns:1fr}
+ .leadership-grid,.skills-grid{grid-template-columns:1fr}
  section{padding:75px 0}
  .section-head{display:block}
  .about-grid,.detail-layout{grid-template-columns:1fr;gap:30px}
@@ -133,7 +150,7 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   <a class="logo" href="#home">US<span>.</span></a>
   <button class="menu" aria-label="Open navigation" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
   <nav>
-   <a href="#home">Home</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact ↗</a>
+   <a href="#home">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#research">Research</a><a href="#leadership">Leadership</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact ↗</a>
   </nav>
  </div>
 </header>
@@ -145,10 +162,10 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
    <div>
     <div class="eyebrow">Uday Sharma / Aerospace Engineering</div>
     <h1>Engineering<br>across <span>disciplines.</span></h1>
-    <p class="hero-copy">Aerospace engineering student at UC Davis exploring the intersection of aerodynamic design, computational analysis, independent research, and technical problem-solving.</p>
+    <p class="hero-copy">Aerospace Science & Engineering student at UC Davis with experience in EV charging R&D, Formula SAE aerodynamics, independent research, and large-scale geospatial analysis.</p>
     <div class="actions">
      <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
-     <a class="btn btn-outline" href="#about">About me</a>
+     <a class="btn btn-outline" href="#experience">Experience</a>
     </div>
    </div>
    <div class="hero-visual" aria-label="Abstract orbital engineering illustration">
@@ -160,13 +177,13 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 
  <div class="stats"><div class="container stat-grid">
   <div class="stat"><strong>13,000+</strong><span>Ukraine video geolocations</span></div>
-  <div class="stat"><strong>2</strong><span>Independent research papers</span></div>
-  <div class="stat"><strong>UC Davis</strong><span>Aerospace engineering</span></div>
+  <div class="stat"><strong>20M+</strong><span>Map platform unique viewers</span></div>
+  <div class="stat"><strong>30%</strong><span>Of verified map geolocation updates</span></div>
  </div></div>
 
  <section id="projects">
   <div class="container">
-   <div class="section-head"><div><div class="eyebrow">01 / Selected work</div><h2>Projects</h2></div><p class="section-intro">Practical engineering and analytical work spanning aerodynamic design, unmanned aircraft, and geospatial intelligence.</p></div>
+   <div class="section-head"><div><div class="eyebrow">01 / Selected work</div><h2>Projects</h2></div><p class="section-intro">Engineering, research, and analytical work spanning vehicle aerodynamics, aircraft design, and geospatial intelligence.</p></div>
    <div class="cards">
     <article class="card">
      <div class="card-art"><span class="art-code">FSAE / AERO / 001</span></div>
@@ -184,6 +201,33 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   </div>
  </section>
 
+ 
+ <section id="experience">
+  <div class="container">
+   <div class="section-head"><div><div class="eyebrow">02 / Professional experience</div><h2>Experience</h2></div><p class="section-intro">Applied engineering, research, and leadership experience across industry, student engineering, and open-source analysis.</p></div>
+   <div class="experience-list">
+    <article class="experience-card">
+     <div class="experience-top"><div><div class="eyebrow">R&D INTERNSHIP · JUNE–AUGUST 2026</div><h3>Exicom-Tritium</h3><p class="experience-role">EV Charging — R&D Intern · Remote, USA</p></div><span class="experience-index">01</span></div>
+     <p>Designed a liquid-cooling module prototype for a DC EV charger, combining component research, CAD iteration, and engineering trade studies.</p>
+     <ul><li>Evaluated pumps, coolants, heat exchangers, and exhaust components to support manufacturing-scale component selection.</li><li>Developed multiple CAD iterations of the integrated cooling module, with reliability and safety as key considerations.</li><li>Presented the proposed solution to the CEO and leadership team; design elements were adopted into future charger plans.</li></ul>
+     <div class="tags"><span class="tag">R&D</span><span class="tag">CAD</span><span class="tag">Thermal management</span><span class="tag">Component selection</span></div>
+    </article>
+    <article class="experience-card">
+     <div class="experience-top"><div><div class="eyebrow">JULY 2024–PRESENT</div><h3>Open-Source Intelligence Analyst</h3><p class="experience-role">map.ukrdailyupdate.com · Remote, USA</p></div><span class="experience-index">02</span></div>
+     <p>Conduct large-scale geospatial and video analysis to identify and verify real-world ground movements and territorial-control changes in Ukraine.</p>
+     <ul><li>Analyze hundreds of media sources and extract thousands of data points for a live operational map.</li><li>Contribute approximately 30% of the platform's verified geolocation updates; the platform has reached more than 20 million unique viewers.</li><li>Compile and categorize data used to advise U.S. Army and government officials on UAV development programs.</li></ul>
+     <div class="tags"><span class="tag">Geospatial analysis</span><span class="tag">OSINT</span><span class="tag">Video verification</span><span class="tag">GIS</span></div>
+    </article>
+    <article class="experience-card">
+     <div class="experience-top"><div><div class="eyebrow">2025–PRESENT</div><h3>UC Davis Formula SAE Racing Team</h3><p class="experience-role">Aerodynamics Subteam Member · Davis, CA</p></div><span class="experience-index">03</span></div>
+     <p>Design and iterate aerodynamic components of the vehicle's front and rear wings to improve downforce and performance.</p>
+     <ul><li>Develop CAD models using SolidWorks and AutoCAD.</li><li>Support design reviews and manufacturing of aerodynamic components.</li></ul>
+     <div class="tags"><span class="tag">Aerodynamics</span><span class="tag">SolidWorks</span><span class="tag">AutoCAD</span></div>
+    </article>
+   </div>
+  </div>
+ </section>
+
  <section class="research" id="research">
   <div class="container">
    <div class="section-head"><div><div class="eyebrow">02 / Independent scholarship</div><h2>Research</h2></div><p class="section-intro">Independent research into the orbital environment, space sustainability, and the strategic implications of activity in low Earth orbit.</p></div>
@@ -194,13 +238,25 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   </div>
  </section>
 
+ 
+ <section id="leadership">
+  <div class="container">
+   <div class="section-head"><div><div class="eyebrow">03 / Leadership & service</div><h2>Leadership</h2></div><p class="section-intro">Organizational leadership, community involvement, and independent teaching.</p></div>
+   <div class="leadership-grid">
+    <article class="leadership-card"><div class="eyebrow">CHAPTER VICE PRESIDENT · AUGUST 2026–PRESENT</div><h3>Phi Gamma Delta</h3><p>Manage the chapter's annual budget of more than $150,000 for a membership of over 40 students, and lead recruitment, fundraising, and networking events.</p></article>
+    <article class="leadership-card"><div class="eyebrow">VOLUNTEER · MARCH 2024–PRESENT</div><h3>Telehelp Ukraine</h3><p>Support outreach and fundraising initiatives for a medical charity, contributing to more than $25,000 raised.</p></article>
+    <article class="leadership-card"><div class="eyebrow">TUTOR · AUGUST 2024–PRESENT</div><h3>Independent Mathematics & Science Tutor</h3><p>Tutor seven middle- and high-school students in mathematics and science, including multivariable and AP calculus, algebra, geometry, chemistry, and physics; also provide SAT/ACT preparation.</p></article>
+   </div>
+  </div>
+ </section>
+
  <section id="about">
   <div class="container">
    <div class="section-head"><div><div class="eyebrow">03 / Background</div><h2>About</h2></div></div>
    <div class="about-grid">
     <div class="about-copy">
-     <p>I'm Uday Sharma, an Aerospace Science and Engineering student at the University of California, Davis. I'm interested in how engineering, analysis, and emerging technologies can address complex problems — from aerodynamic performance to the long-term sustainability of space.</p>
-     <p>My work spans hands-on engineering through Formula Student, independent research into the orbital environment, and large-scale open-source geospatial analysis. I enjoy learning new technical disciplines and applying them to problems where rigorous analysis matters.</p>
+     <p>I'm Uday Sharma, an Aerospace Science & Engineering student at the University of California, Davis. My interests include aerospace systems, aerodynamic design, emerging technologies, and the engineering challenges behind making advanced capabilities more accessible.</p>
+     <p>My experience includes EV charging R&D at Exicom-Tritium, aerodynamic development with UC Davis Formula SAE, independent research into the orbital environment, and large-scale open-source geospatial analysis. I enjoy moving between detailed technical work and the broader systems-level questions that shape engineering decisions.</p>
      <p>I'm particularly interested in aerospace systems, aircraft design, space technology, and the engineering challenges behind making advanced capabilities more accessible.</p>
     </div>
     <div class="focus-list">
@@ -209,7 +265,16 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
      <div class="focus"><span>Computational analysis</span><span>03</span></div>
      <div class="focus"><span>Geospatial intelligence</span><span>04</span></div>
      <div class="focus"><span>Independent research</span><span>05</span></div>
+     <div class="focus"><span>Thermal systems & R&D</span><span>06</span></div>
     </div>
+   </div>
+  </div>
+  <div class="container skills-panel">
+   <div class="eyebrow">Technical toolkit</div>
+   <div class="skills-grid">
+    <div><strong>Engineering & CAD</strong><span>SolidWorks · AutoCAD</span></div>
+    <div><strong>Programming & analysis</strong><span>MATLAB · Python · R</span></div>
+    <div><strong>Languages</strong><span>English (native) · Spanish (fluent)</span></div>
    </div>
   </div>
  </section>
