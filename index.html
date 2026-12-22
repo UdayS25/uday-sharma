@@ -294,28 +294,28 @@ footer{padding:30px 0;border-top:1px solid var(--line);color:var(--muted);font-s
   <h2>Overview</h2><p>As a member of the Formula Student aerodynamics subteam, I contribute to the design and development of the vehicle's aerodynamic package, with a particular personal focus on the front wing.</p>
   <h2>Engineering approach</h2><p>The project involves translating aerodynamic objectives into a practical geometry, evaluating design choices, and iterating toward a configuration that performs within the constraints of a student-built race car.</p>
   <h2>Final design</h2>
-  <figure class="fig"><img src="images/fsae/front-wing-iso.svg" alt="Isometric view of the three-element front wing with midplates, brackets and toed endplates" loading="lazy"><figcaption>FINAL DESIGN / isometric view from the CAD geometry. Dashed outline: assumed nose cone.</figcaption></figure>
+  <figure class="fig"><img src="images/front-wing-iso.svg" alt="Isometric view of the three-element front wing with midplates, brackets and toed endplates" loading="lazy"><figcaption>FINAL DESIGN / isometric view from the CAD geometry. Dashed outline: assumed nose cone.</figcaption></figure>
   <table><tr><th>Item</th><th>Final configuration</th></tr><tr><td>Elements</td><td>NACA 6412 mainplane (250 mm) + NACA 4412 flaps (170 mm, 110 mm)</td></tr><tr><td>Incidence (inverted)</td><td>Main 3.0° root to 4.5° outboard; flap 1 at 18°; flap 2 at 32° global</td></tr><tr><td>Slots</td><td>4.0 mm trailing-edge gaps, 2 to 2.5 mm overlaps (about 3.5 mm minimum slot)</td></tr><tr><td>Planform</td><td>1300 mm span (1343 mm with endplates); flaps split around the nose, mainplane continuous beneath it</td></tr><tr><td>Mounting</td><td>Twin midplates straddling the nose, slot-and-tab brackets, aluminium end-pieces with pivot and adjustment holes</td></tr><tr><td>Endplates</td><td>Footplate and a 5° toed outwash rear panel</td></tr><tr><td>Envelope</td><td>862 mm reach, 232 mm height, 30 mm footplate clearance: inside the width, reach and height limits checked (assumed car)</td></tr></table>
   <div class="fig-grid">
-   <figure class="fig"><img src="images/fsae/section.svg" alt="Dimensioned section of the three-element stack" loading="lazy"><figcaption>SECTION / root vs outboard station, slots and clearance</figcaption></figure>
-   <figure class="fig"><img src="images/fsae/plan.svg" alt="Plan view against the rule envelope" loading="lazy"><figcaption>PLAN / geometry against the rule envelope</figcaption></figure>
+   <figure class="fig"><img src="images/section.svg" alt="Dimensioned section of the three-element stack" loading="lazy"><figcaption>SECTION / root vs outboard station, slots and clearance</figcaption></figure>
+   <figure class="fig"><img src="images/plan.svg" alt="Plan view against the rule envelope" loading="lazy"><figcaption>PLAN / geometry against the rule envelope</figcaption></figure>
   </div>
   <h2>Renders</h2>
   <div class="fig-grid">
-   <figure class="fig"><img src="images/fsae/render-iso.jpg" alt="Front-left render of the wing" loading="lazy"><figcaption>FRONT-LEFT</figcaption></figure>
-   <figure class="fig"><img src="images/fsae/render-front.jpg" alt="Front view of the wing" loading="lazy"><figcaption>FRONT</figcaption></figure>
-   <figure class="fig"><img src="images/fsae/render-side.jpg" alt="Side view of the wing" loading="lazy"><figcaption>SIDE</figcaption></figure>
-   <figure class="fig"><img src="images/fsae/render-top.jpg" alt="Plan view render of the wing" loading="lazy"><figcaption>PLAN</figcaption></figure>
+   <figure class="fig"><img src="images/render-iso.jpg" alt="Front-left render of the wing" loading="lazy"><figcaption>FRONT-LEFT</figcaption></figure>
+   <figure class="fig"><img src="images/render-front.jpg" alt="Front view of the wing" loading="lazy"><figcaption>FRONT</figcaption></figure>
+   <figure class="fig"><img src="images/render-side.jpg" alt="Side view of the wing" loading="lazy"><figcaption>SIDE</figcaption></figure>
+   <figure class="fig"><img src="images/render-top.jpg" alt="Plan view render of the wing" loading="lazy"><figcaption>PLAN</figcaption></figure>
   </div>
   <h2>Aerodynamic analysis</h2>
   <p>A three-dimensional vortex-lattice model of all three elements with a ground-effect image, plus viscous section analysis and hand calculations, was used to size the wing, estimate loads, and test sensitivity to ride height, pitch, and yaw.</p>
-  <figure class="fig"><img src="images/fsae/results.svg" alt="Downforce by element, ride-height sensitivity and headline numbers" loading="lazy"><figcaption>RESULTS / 20 m/s, nominal 40 mm mainplane clearance</figcaption></figure>
+  <figure class="fig"><img src="images/results.svg" alt="Downforce by element, ride-height sensitivity and headline numbers" loading="lazy"><figcaption>RESULTS / 20 m/s, nominal 40 mm mainplane clearance</figcaption></figure>
   <ul><li>About <strong>415 N</strong> of modelled downforce at 20 m/s, roughly two thirds from the mainplane.</li><li>Downforce stays within about ±2% over ±2° of pitch and changes by about 1% at 6° of yaw.</li><li>Hand estimates: about 0.6 mm tip deflection under a 200 N load, and a 4.1× bending margin on the nose bracket under a 1.5× factored load.</li></ul>
   <div class="note"><p><strong>Key finding.</strong> The viscous analysis shows flap 2 would be deeply stalled on its own at 32°; the model credits it with about 42 N only because it assumes the slot keeps the flow attached. Whether it does is the first question for full CFD, and the likely fixes are a smaller flap-2 deflection, a larger slot, or a Gurney tab.</p></div>
   <details class="calc"><summary>More analysis plots</summary><div class="calc-body">
-   <figure class="fig"><img src="images/fsae/polars.png" alt="Isolated section polars" loading="lazy"><figcaption>ISOLATED SECTION POLARS / viscous analysis at the operating Reynolds numbers</figcaption></figure>
-   <figure class="fig"><img src="images/fsae/loading-map.png" alt="Spanwise loading and panel load map" loading="lazy"><figcaption>LOADING / spanwise distribution and planform panel load map</figcaption></figure>
-   <figure class="fig"><img src="images/fsae/sensitivities.png" alt="Ride height, pitch, yaw and speed sensitivities" loading="lazy"><figcaption>SENSITIVITIES / ride height, pitch, yaw and speed</figcaption></figure>
+   <figure class="fig"><img src="images/polars.png" alt="Isolated section polars" loading="lazy"><figcaption>ISOLATED SECTION POLARS / viscous analysis at the operating Reynolds numbers</figcaption></figure>
+   <figure class="fig"><img src="images/loading-map.png" alt="Spanwise loading and panel load map" loading="lazy"><figcaption>LOADING / spanwise distribution and planform panel load map</figcaption></figure>
+   <figure class="fig"><img src="images/sensitivities.png" alt="Ride height, pitch, yaw and speed sensitivities" loading="lazy"><figcaption>SENSITIVITIES / ride height, pitch, yaw and speed</figcaption></figure>
   </div></details>
   <h2>Calculations</h2>
   <p>The working behind the numbers above. Open any block to see the formulas, inputs and tables; the full write-up and the raw data are linked at the end.</p>
@@ -332,7 +332,7 @@ F_side   = F_design / 2                       = 486 N
   <h2>Limitations</h2>
   <p>The aerodynamic model is low-order and inviscid, with no separation, endplate, wheel, or nose effects, so it tends to over-predict, especially at low ride height. It is not RANS CFD or wind-tunnel data. Car-side dimensions (track, tire, nose, chassis) are assumptions, and some rule values still need checking against the full rulebook.</p>
   <h2>Next steps</h2><ul><li>RANS CFD with transition modelling: half-car, rotating wheel, ride-height, pitch, and yaw sweeps.</li><li>FEA of the midplates and nose attachment, then a physical load test.</li><li>Build the midplates as sandwich panels instead of 6 mm aluminium.</li></ul>
-  <div class="dl-row"><a class="card-link" href="https://github.com/UdayS25/uday-sharma/blob/main/documents/fsae-front-wing-calculations.md">Full calculations and assumptions ↗</a><a class="card-link" href="documents/fsae-data/aero_results.json">Results data (JSON) ↗</a><a class="card-link" href="documents/fsae-data/section_polars_neuralfoil.csv">Section polars (CSV) ↗</a><a class="card-link" href="documents/fsae-front-wing-analysis-code.zip">Analysis code (ZIP) ↗</a></div>
+  <div class="dl-row"><a class="card-link" href="https://github.com/UdayS25/uday-sharma/blob/main/documents/fsae-front-wing-calculations.md">Full calculations and assumptions ↗</a><a class="card-link" href="documents/aero_results.json">Results data (JSON) ↗</a><a class="card-link" href="documents/section_polars_neuralfoil.csv">Section polars (CSV) ↗</a><a class="card-link" href="documents/fsae-front-wing-analysis-code.zip">Analysis code (ZIP) ↗</a></div>
  </div><aside class="detail-side"><div class="side-item"><small>Organization</small><span>UC Davis Formula Student</span></div><div class="side-item"><small>Team</small><span>Aerodynamics</span></div><div class="side-item"><small>Focus</small><span>Front-wing design</span></div><div class="side-item"><small>Tools</small><span>Fusion 360 / Python / vortex-lattice &amp; section analysis</span></div><div class="side-item"><small>Role</small><span>Team contributor</span></div></aside></div>
  </div></section>
 
